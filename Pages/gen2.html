@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGAMIS WEB - GEN 2</title>
+    <link rel="stylesheet" href="../reset.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../gen-template.css">
+</head>
+
+<body>
+
+    <div id="gen-root"></div>
+
+    <script src="../anime.min.js"></script>
+    <script src="../script.js"></script>
+    <script src="../gen-widget.js"></script>
+    <script>
+        const genData = {
+            generationName: "GEN 2",
+            term: "Nhiệm kỳ 2018 - 2019",         // ← Đổi nhiệm kỳ
+            logoUrl: "../assets/582696048_1406053244853117_580742030979732830_n.jpg",
+            backgroundUrl: "../assets/Gen_2/fullmoon2.jpg",       // ← Thêm ảnh nền Gen 2 vào đây
+
+            theme: {
+                primaryColor: "#0d1a2e",            // Nền tối sắc xanh navy
+                secondaryColor: "#1565c0",          // Xanh dương đậm
+                accentColor: "#90caf9",             // Xanh nhạt - gradient chữ đầu
+                accentColor2: "#e3f2fd",            // Xanh rất nhạt - gradient chữ cuối
+                timelineWidth: "2000px",
+                backgroundOverlayOpacity: 0.6,      // Độ tối của overlay (0 = trong suốt, 1 = đen hoàn toàn)
+                textGlowIntensity: 10,              // Độ glow chữ h1 hero (0 = tắt, 10 = mạnh nhất)
+                hoverBorderColor: "#90caf9"         // Màu viền khi hover card
+            },
+
+            about: {
+                title: "Kế Thừa & Phát Triển",     // ← Đổi tiêu đề about
+                content: "Thế hệ 2 của BOGAMIS tiếp nối ngọn lửa từ những người tiên phong, mang theo khát vọng xây dựng một cộng đồng lớn mạnh hơn. Với nhiều hoạt động sáng tạo và đa dạng hơn, GEN 2 đã để lại những dấu ấn đặc biệt trong hành trình phát triển của câu lạc bộ."
+            },
+
+            timeline: [
+                {
+                    title: "08/07/2018",
+                    description: "🔥🔥🔥 ẢNH CLUB FAIR + ĐĂNG KÝ THÀNH VIÊN❗️ \n\n Nếu bạn lỡ việc đăng ký thành viên hoặc muốn giới thiệu cho bạn bè cùng tham gia hãy làm đơn đăng ký ở đây nhé! 😆",
+                    imageUrls: [
+                        "../assets/Gen_1/lupphe.jpg",
+                        "../assets/Gen_1/lupphe1.jpg",
+                        "../assets/Gen_1/lupphe2.jpg",
+                        "../assets/Gen_1/lupphe3.jpg"
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap:wrap;",
+                        imageStyle: "width: 48%; height: 200px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/bogamis/posts/pfbid0XDgLYUT3nQPs2djDahucMqFk4Aex3w1M4LwQxEEy4zNwfUdW221zbHMS2PEEozhTl"
+                },
+                {
+                    title: "25/08/2018",
+                    description: "MINI EVENT CÙNG #BOGAMIS \n\n Bạn vừa kết thúc tháng học hè? Đang cảm thấy chán nản vì ba tháng hè sắp kết thúc? Muốn tìm chỗ để chơi nốt lần cuối trước khi vào năm học? Vậy còn chần chờ gì mà không đến với Bogamis trong Mini Event sắp tới nàooooooo",
+                    imageUrls: [
+                        "../assets/Gen_2/explodingkitten.jpg",
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap:wrap;",
+                        imageStyle: "width: 100%; height: 350px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo.php?fbid=556966514737859&set=pb.100063453651063.-2207520000&type=3"
+                },
+                {
+                    title: "16/09/2018",
+                    description: "𝑭𝑼𝑳𝑳 𝑴𝑶𝑶𝑵 - 𝒆𝒗𝒆𝒏𝒕 𝒐𝒇 𝑩𝒐𝒈𝒂𝒎𝒊𝒔 \n\n Tiến dần vào mặt tối vĩnh cửu của Mặt Trăng, nơi ánh sáng chưa từng chiếu rọi. Giữa màn đêm đen đặc bị bỏ lại chỉ có bạn cùng người đồng hành. Và hành trình của bạn bắt đầu từ đó. \n\n Khi trăng tròn, cuộc chiến khốc liệt sẽ được diễn ra mà hơn ai hết - bạn hoặc là nhân vật chính của câu chuyện, hoặc là mồi săn để tiêu diệt của những kẻ thù khác.",
+                    imageUrls: [
+                        "../assets/Gen_2/fullmoon.jpg",
+                        "../assets/Gen_2/fullmoon2.jpg"
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap:wrap;",
+                        imageStyle: "width: 100%; height: 300px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo/?fbid=570325463401964&set=pb.100063453651063.-2207520000"
+                },
+                {
+                    title: "24/12/2018",
+                    description: "🎄#GIVEAWAY - Mini event đêm Giáng Sinh \n\n 👉 Cách thức tham gia\n- Comment dự đoán điểm học kì Hoá của Hội trưởng Bogamis bên dưới + tag 2 người bạn\n- Share bài viết ở chế độ công khai",
+                    imageUrls: [
+                        "../assets/Gen_2/minigame.jpg",
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap:wrap;",
+                        imageStyle: "width: 100%; height: 400px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo.php?fbid=621991748235335&set=pb.100063453651063.-2207520000&type=3"
+                },
+                {
+                    title: "20/01/2019",
+                    description: "𝐋𝐔𝐍𝐀𝐑 𝐍𝐄𝐖 𝐘𝐄𝐀𝐑 𝐄𝐕𝐄𝐍𝐓\n\nTrong dịp Tết này, các bạn đã sẵn sàng cho sự kiện kế tiếp? Lấy cảm hứng từ board game Mèo Nổ, một chặng đua mới đầy kịch tính...\n Hứa hẹn mang nhiều điều thú vị đến với bạn!",
+                    imageUrls: [
+                        "../assets/Gen_2/luna.jpg",
+                        "../assets/Gen_2/luna2.jpg"
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap:wrap;",
+                        imageStyle: "width: 48%; height: 200px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo/?fbid=639784729789370&set=pb.100063453651063.-2207520000"
+                }
+            ]
+        };
+
+        // Render Widget
+        document.addEventListener('DOMContentLoaded', () => {
+            const widget = new GenerationWidget(genData);
+            widget.mount('gen-root');
+        });
+    </script>
+</body>
+
+</html>

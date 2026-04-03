@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGAMIS WEB - GEN - 1</title>
+    <link rel="stylesheet" href="../reset.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../gen-template.css">
+</head>
+
+<body>
+
+    <div id="gen-root"></div>
+
+    <script src="../anime.min.js"></script>
+    <script src="../script.js"></script>
+    <script src="../gen-widget.js"></script>
+    <script>
+        const genData = {
+            generationName: "GEN 1",
+            term: "Nhiệm kỳ 2015 - 2016",
+            logoUrl: "../assets/582696048_1406053244853117_580742030979732830_n.jpg",
+            backgroundUrl: "../assets/Gen_1/Gen1full.jpg",
+            theme: {
+                primaryColor: "#1a1a1a",     
+                secondaryColor: "#c2185b",   
+                accentColor: "#f8a5c2",        
+                accentColor2: "#fde8f0",       
+                timelineWidth: "2000px",
+                backgroundOverlayOpacity: 0.6, 
+                textGlowIntensity: 10,          
+                hoverBorderColor: "#f8a5c2"  
+            },
+
+            about: {
+                title: "Dấu Ấn Tiên Phong",
+                content: "Thế hệ 1 của BOGAMIS là những người đặt nền móng đầu tiên cho câu lạc bộ. Với tinh thần nhiệt huyết và sức trẻ, những hoạt động đầu tiên tuy mộc mạc nhưng đã gắn kết các thành viên lại với nhau, tạo tiền đề vững chắc cho sự phát triển của các thế hệ tiếp theo."
+            },
+
+            timeline: [
+                {
+                    title: "28/09/2017",
+                    description: "Thành lập câu lạc bộ vào ngày 28/09/2017. Bởi các thành viên lớp chuyên Văn với Founder: Nguyễn Văn Mạnh.",
+                    imageUrl: "../assets/Gen_1/logogen1.jpg",
+                    url: "https://www.facebook.com/photo.php?fbid=414228499011662&set=pb.100063453651063.-2207520000&type=3"  // (Tuỳ chọn) Gắn link URL → toàn bộ card sẽ là link nhấn được
+                },
+                {
+                    title: "23/10/2017",
+                    description: "Tổ chức sự kiện truyền thống Halloween 'ĐÊM HỘI CỦA SÓI'",
+                    imageUrls: [
+                        "../assets/Gen_1/MaSoi.jpeg",
+                        "../assets/Gen_1/demhalo.jpg",
+                        "../assets/Gen_1/danhsachdky.jpg"
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;",
+                        imageStyle: "width: 32%; height: 200px; object-fit: cover; flex-grow: 1;"
+                    },
+                    url: "https://www.facebook.com/photo.php?fbid=375772152857297&set=pb.100063453651063.-2207520000&type=3"
+                },
+                {
+                    title: "04/11/2017",
+                    description: "🌸 Gặp mặt hội viên lần 3 🌸\n\nVậy là kể từ Halloween tới giờ, tụi mình chưa tụ tập lại rồi, mọi người có nhớ nhau hông?",
+                    imageUrls: [
+                        "../assets/Gen_1/gapmathoivienlan3.jpg"
+                    ],
+
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover; border-radius: 10px;"
+                    },
+                    url: "https://www.facebook.com/photo/?fbid=381832442251268&set=pb.100063453651063.-2207520000",
+                },
+                {
+                    title: "04/11/2017",
+                    description: "🌸 Gặp mặt #4 14h30 tại sảnh B\n\nNgày chủ nhật đẹp trời, người yêu về quê, crush đi chơi với bạn, bạn bè đi chơi với crush, gia đình thì đi đám cưới,... bạn sẽ làm gì ?\n",
+                    imageUrls: [
+                        "../assets/Gen_1/gapmatlan4.jpg"
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo/?fbid=391303647970814&set=pb.100063453651063.-2207520000"
+                },
+                {
+                    title: "06/12/2017",
+                    description: "🎄☃️ Đông này cùng quây quần bên nhau và chơi trò chơi truyền thống nào!",
+                    imageUrls: [
+                        "../assets/Gen_1/christmas.jpg",
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo/?fbid=396400237461155&set=pb.100063453651063.-2207520000"
+                },
+                {
+                    title: "24/12/2017",
+                    description: "🎄Mini game đêm Giáng sinh✨ \n\n Cách thức tham gia:Hãy dự đoán điểm học kì Hoá của Hội trưởng Bogamis dưới phần bình luận, và tag thêm một người bạn để nhận chung món quà may mắn nhaaaaa!🎉",
+                    imageUrls: [
+                        "../assets/Gen_1/minigame.jpg",
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo/?fbid=404330740001438&set=pb.100063453651063.-2207520000"
+                },
+                {
+                    title: "24/12/2017",
+                    description: "🎄Mini game đêm Giáng sinh✨ \n\n Cách thức tham gia:Hãy dự đoán điểm học kì Hoá của Hội trưởng Bogamis dưới phần bình luận, và tag thêm một người bạn để nhận chung món quà may mắn nhaaaaa!🎉",
+                    imageUrls: [
+                        "../assets/Gen_1/titlebogamoon2.jpg",
+                        "../assets/Gen_1/bogamoon2.jpg",
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap:wrap;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo/?fbid=407990772968768&set=pb.100063453651063.-2207520000"
+                },
+                {
+                    title: "10/03/2018",
+                    description: "🐺 MA SÓI ONLINE #8\n\n🔥Lần tổ chức thứ 8 với luật chơi mới và hàng loạt nhân vật mới để các bạn phát huy cao độ khả năng suy luận.",
+                    imageUrls: [
+                        "../assets/Gen_1/msoionline.jpg",
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap:wrap;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo/?fbid=439527816481730&set=pb.100063453651063.-2207520000"
+                },
+                {
+                    title: "04/06/2018",
+                    description: "☀️ MA SÓI ONLINE #9\n\nCùng Bogamis đón hè với những người bạn mới nào! Với lối chơi cơ bản nhất nhưng giới hạn 12 người chơi được lọc kĩ càng để mang đến một trận đấu đầy chất lượng và thú dzị :)))\nCòn chờ gì mà không đăng ký nhanh gọn lẹ để giành một suất tham gia nàooooo",
+                    imageUrls: [
+                        "../assets/Gen_1/msoionl9.jpg",
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px; flex-wrap:wrap;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url:"https://www.facebook.com/photo/?fbid=478889302545581&set=pb.100063453651063.-2207520000"
+                }
+            ]
+        };
+
+        // Render Widget
+        document.addEventListener('DOMContentLoaded', () => {
+            const widget = new GenerationWidget(genData);
+            widget.mount('gen-root');
+        });
+    </script>
+</body>
+
+</html>

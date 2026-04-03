@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGAMIS</title>
+    <link rel="icon" href="../assets/Bogamis Icon.png" type="image/png">
+    <link rel="stylesheet" href="../reset.css">
+    <link rel="stylesheet" href="../style.css?v=9">
+</head>
+
+<body>
+    <div id="settings-modal" class="settings-modal">
+        <div class="settings-content">
+            <div class="settings-header">
+                <h3 data-i18n="settings.title">Cài Đặt Hiển Thị</h3>
+                <button id="close-settings" class="close-btn">&times;</button>
+            </div>
+            <div class="setting-group">
+                <label for="setting-theme" data-i18n="settings.theme">Giao Diện Navbar</label>
+                <select id="setting-theme">
+                    <option value="light" data-i18n="settings.theme.light">Sáng (White)</option>
+                    <option value="dark" data-i18n="settings.theme.dark">Tối (Dark Nav)</option>
+                </select>
+            </div>
+            <div class="setting-group">
+                <label for="setting-accent" data-i18n="settings.accent">Màu Chủ Đạo</label>
+                <input type="color" id="setting-accent" value="#e58d97">
+            </div>
+            <div class="setting-group">
+                <label for="setting-fontsize">
+                    <span data-i18n="settings.fontsize">Cỡ Chữ</span>
+                    <span class="setting-value" id="fontsize-value">100%</span>
+                </label>
+                <input type="range" id="setting-fontsize" min="80" max="130" value="100" step="5">
+            </div>
+            <div class="setting-group">
+                <label>
+                    <input type="checkbox" id="setting-animations" checked>
+                    <span data-i18n="settings.animations">Hiệu Ứng Chuyển Động</span>
+                </label>
+            </div>
+            <hr class="settings-divider">
+            <button id="settings-reset" class="settings-reset-btn" data-i18n="settings.reset">↺ Khôi Phục Mặc Định</button>
+        </div>
+    </div>
+    <nav id="navbar" class="glass-panel">
+        <a href="#" class="logo">
+            <img src="../assets/582696048_1406053244853117_580742030979732830_n.jpg" alt="BOGAMIS Logo">
+            <span>BOGAMIS</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home" data-i18n="nav.home">Trang Chủ</a></li>
+            <li><a href="about-us.html" data-i18n="nav.about">Về Chúng Tôi</a></li>
+            <li class="nav-item dropdown">
+                <a href="#generations"><span data-i18n="nav.generations">Các Thế Hệ</span> ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="gen9.html">Gen 9</a></li>
+                    <li><a href="gen8.html">Gen 8</a></li>
+                    <li><a href="gen7.html">Gen 7</a></li>
+                    <li><a href="gen6.html">Gen 6</a></li>
+                    <li><a href="gen5.html">Gen 5</a></li>
+                    <li><a href="gen4.html">Gen 4</a></li>
+                    <li><a href="gen3.html">Gen 3</a></li>
+                    <li><a href="gen2.html">Gen 2</a></li>
+                    <li><a href="gen.html">Gen 1</a></li>
+                </ul>
+            </li>
+        </ul>
+        <div class="nav-actions">
+            <button id="lang-switch-btn" class="lang-switch">🇻🇳 VI</button>
+            <button id="settings-btn" class="icon-btn" title="Settings">⚙️</button>
+            <a href="https://www.facebook.com/bogamis" target="_blank" class="btn" style="padding: 0.6rem 1.4rem;" data-i18n="nav.donate">Hỗ trợ</a>
+        </div>
+    </nav>
+    
+    <section id="home" class="hero">
+        <img src="../assets/503278027_1254695753322201_7500022715823705309_n.jpg" alt="Background" class="hero-background">
+        <div class="hero-content">
+            <h1 class="text-gradient" data-i18n="hero.title">Hành Trình Tự Hào</h1>
+            <p data-i18n="hero.desc">Nhìn lại chặng đường phát triển và những dấu ấn của 9 thế hệ BOGAMIS.</p>
+            <a href="#generations" class="btn" data-i18n="hero.btn">Khám Phá Ngay</a>
+        </div>
+    </section>
+
+    <section id="generations" class="generations">
+        <div class="section-header reveal">
+            <h2 class="text-gradient" data-i18n="gens.title">CÁC THẾ HỆ BOGAMIS</h2>
+            <p data-i18n="gens.desc">Mỗi thế hệ là một mảnh ghép quan trọng tạo nên bức tranh toàn cảnh về sự phát triển của câu lạc bộ.</p>
+        </div>
+        <div class="grid-container" id="generations-grid"></div>
+    </section>
+
+    <section class="stats-section reveal smooth-fade-y" style="padding: 10rem 10%; background: linear-gradient(to bottom, #0d1222 0%, rgba(0,0,0,0.65) 15%, rgba(0,0,0,0.65) 85%, #0d1222 100%), url('../assets/Collaborations/randum.jpg') center/cover no-repeat;">
+        <div class="stats-header" style="text-align: center; padding-bottom: 3rem;">
+            <h2 data-i18n="stats.title">Những con số nổi bật</h2>
+            <p data-i18n="stats.desc">Nhìn lại những thành tựu đáng tự hào của BOGAMIS qua 9 thế hệ hoạt động và phát triển.</p>
+        </div>
+        <div class="stats-grid">
+            <div class="stats-boxes">
+                <div class="stat-box">
+                    <div class="stat-number">9</div>
+                    <div class="stat-label" data-i18n="stats.gen">Thế hệ</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">360+</div>
+                    <div class="stat-label" data-i18n="stats.members">Thành viên và cựu thành viên  </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label" data-i18n="stats.projects">Dự án</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label" data-i18n="stats.events">Sự kiện</div>
+                </div>
+            </div>
+            <div class="stats-card">
+                <h3>BOGAMIS</h3>
+                <p data-i18n="stats.card_desc">Hành trình 9 năm kết nối những trái tim nhiệt huyết.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="highlights-section reveal smooth-fade-y" style="background: linear-gradient(to bottom, #0d1222 0%, rgba(0,0,0,0.65) 15%, rgba(0,0,0,0.65) 85%, #0a0f20 100%), url('../assets/Collaborations/apo.jpg') center/cover;">
+        <div class="section-header">
+            <h2 class="text-gradient" data-i18n="highlights.title">Hoạt Động Nổi Bật</h2>
+            <p data-i18n="highlights.desc">Những khoảnh khắc đáng nhớ trong hành trình của BOGAMIS.</p>
+        </div>
+        <div class="highlights-grid">
+            <div class="highlight-card reveal cursor-pointer" data-activity="werewolf">
+                <button class="card-back-btn" aria-label="Quay lại"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg></button>
+                <div class="card-img-wrapper">
+                    <img class="card-cover" src="../assets/masoi.jpg" alt="Giải Đấu Ma Sói">
+                </div>
+                <h3 data-i18n="highlights.werewolf.title">GIẢI ĐẤU MA SÓI ONLINE</h3>
+                <p class="card-short-desc" data-i18n="highlights.werewolf.desc">Giải đấu Ma Sói thường niên quy tụ rất nhiều người chơi, tạo nên những trận đấu kịch tính và đầy chiến thuật.</p>
+                <div class="card-expanded-content">
+                    <div class="card-date" data-i18n="highlights.werewolf.date">Tháng 6-7 - Hàng Năm</div>
+                    <p class="card-full-desc" data-i18n="highlights.werewolf.full">Giải đấu Ma Sói là sự kiện thường niên đáng mong chờ của BOGAMIS, thu hút nhiều người tham dự. Trước mỗi trận đấu sẽ thông báo những <span style="font-weight: bold; color: white"><a href="https://lensxoan.vn/blogs/kham-pha/huong-dan-choi-ma-soi-cho-nguoi-moi?srsltid=AfmBOorV6P7qTHncsUfp8Pq4MaBJyGbeH86cCIs4_Gj8dsRRPR7twJdH" target="_blank" style="color: inherit; text-decoration: none">ROLE</a></span> được sử dụng trong trận đấu đó. Sau đó, người chơi sẽ được đắm chìm những giây phút đầy căng thẳng dối trá, nơi nghệ thuật thao túng tâm lý và tinh thần đồng đội được bộc lộ rõ rệt nhất. Bối cảnh sẽ được BTC chuẩn bị kỹ lưỡng để giúp mỗi năm tổ chức đều có cá tính riêng của bản thân.</p>
+                    <div class="card-gallery" style="grid-template-columns: repeat(3, 1fr);">
+                        <img src="../assets/masoi1.jpg" style="height: 400px;" alt="Ma Sói 1">
+                        <img src="../assets/masoi2.jpg" style="height: 400px;" alt="Ma Sói 2">
+                        <img src="../assets/masoi3.jpg" style="height: 400px;" alt="Ma Sói 3">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="highlight-card reveal cursor-pointer" data-activity="bogamoon">
+                <button class="card-back-btn" aria-label="Quay lại"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg></button>
+                <div class="card-img-wrapper">
+                    <img class="card-cover" src="../assets/bogamoon.jpg" alt="Running Man">
+                </div>
+                <h3 data-i18n="highlights.bogamoon.title">RUNNING MAN BOGAMOON</h3>
+                <p class="card-short-desc" data-i18n="highlights.bogamoon.desc">Sự kiện vận động ngoài trời kết hợp trí tuệ và thể lực, mang đến những giây phút đầy hào hứng cho các bạn tham gia.</p>
+                <div class="card-expanded-content">
+                    <div class="card-date" data-i18n="highlights.bogamoon.date">Trung Thu - Hằng Năm</div>
+                    <p class="card-full-desc" data-i18n="highlights.bogamoon.full">Lấy cảm hứng từ chương trình truyền hình thực tế nổi tiếng "Running Man" phiên bản BOGAMIS là một chuỗi thử thách kết hợp hoàn hảo giữa thể lực và trí tuệ được gọi là sự kiện truyền thống của CLB: <span style="font-weight:bold">BOGAMOON</span>. Các bạn tham gia sẽ giải mã câu đố, vượt qua các thử thách vận động và dĩ nhiên không thể thiếu vòng Xé Bảng Tên đầy kịch tính. Đây là hoạt động ngoài trời giúp các thành viên giải tỏa căng thẳng và tăng cường sự gắn kết.</p>
+                    <div class="card-gallery" style="grid-template-columns: repeat(3, 1fr);">
+                        <img src="../assets/run1.jpg" style="height: 400px;" alt="Running Man 1">
+                        <img src="../assets/run2.jpg" style="height: 400px;" alt="Running Man 2">
+                        <img src="../assets/run3.jpg" style="height: 400px;" alt="Running Man 3">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="highlight-card reveal cursor-pointer" data-activity="awards">
+                <button class="card-back-btn" aria-label="Quay lại"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg></button>
+                <div class="card-img-wrapper">
+                    <img class="card-cover" src="../assets/Collaborations/randum.jpg" alt="Sinh Hoạt CLB">
+                </div>
+                <h3 data-i18n="highlights.awards.title">BOGAMIS' CHOICE AWARDS</h3>
+                <p class="card-short-desc" data-i18n="highlights.awards.desc">Lễ trao giải thường niên của CLB để vinh danh những cá nhân và tập thể có đóng góp xuất sắc cho nền Boardgame Việt Nam nói riêng và thế giới nói chung.</p>
+                <div class="card-expanded-content">
+                    <div class="card-date" data-i18n="highlights.awards.date">Tháng 12 - Hằng Năm</div>
+                    <div class="card-full-desc" data-i18n="highlights.awards.full">Ở sự kiện truyền thống này của BOGAMIS các bạn trong câu lạc bộ họp để đề xuất các Boardgame ứng cử cho các hạng mục. Sau đó là chuỗi các hoạt động truyền thông để kiếm phiếu bầu cho các Boardgame được đề cử. Và cuối cùng sau khi kết thúc trao giải sẽ viết Email cảm ơn nhà phát hành cũng như tác giả của Boardgame để vinh danh họ <span style="font-style: italic; color: rgba(255, 255, 255, 0.64)">(tựa như quả bóng vàng của Boardgame)</span> </div>
+                    <div class="card-gallery" style="grid-template-columns: repeat(3, 1fr);">
+                        <img src="../assets/bogamischoice1.jpg" style="height: 400px;" alt="Bogamis' Choice Awards 1">
+                        <img src="../assets/bogamischocie2.jpg" style="height: 400px;" alt="Bogamis' Choice Awards 2">
+                        <img src="../assets/bogamischocie3.jpg" style="height: 400px;" alt="Bogamis' Choice Awards 3">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="highlight-card reveal cursor-pointer" data-activity="charity">
+                <button class="card-back-btn" aria-label="Quay lại"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg></button>
+                <div class="card-img-wrapper">
+                    <img class="card-cover" src="../assets/ap.jpg" alt="Gây Quỹ Thiện Nguyện">
+                </div>
+                <h3 data-i18n="highlights.charity.title">BOGAMIS' CHARITY ACTIVITIES</h3>
+                <p class="card-short-desc" data-i18n="highlights.charity.desc">BOGAMIS tổ chức các hoạt động gây quỹ ý nghĩa, đóng góp cho cộng đồng và lan tỏa giá trị nhân văn.</p>
+                <div class="card-expanded-content">
+                    <div class="card-date" data-i18n="highlights.charity.date">Tháng 5-6 - Hằng Năm</div>
+                    <p class="card-full-desc" data-i18n="highlights.charity.full">Với quỹ mà CLB gây dựng được sau đó sẽ được bỏ vào quỹ cộng đồng <span><a href="https://www.facebook.com/littlepepper.foundation" target="_blank" style="color: #fff; text-decoration: none; font-weight: bold;">Little Pepper Foundation</a></span> sau đó sẽ thực hiện các hoạt động thiện nguyện ở vùng khó khăn, những người có hoàn cảnh nghèo khó. Các bạn tham gia đều làm theo phương châm "Dù hành động tích cực nhỏ đến đâu thì cũng đều sẽ có lợi ích" nên không ngại việc khó, việc dễ chỉ sợ không có việc làm.</p>
+                    <div class="card-gallery" style="grid-template-columns: repeat(3, 1fr);">
+                        <img src="../assets/lil.jpg" style="height: 400px;" alt="Bogamis' Choice Awards 1">
+                        <img src="../assets/lil2.jpg" style="height: 400px;" alt="Bogamis' Choice Awards 2">
+                        <img src="../assets/lil3.jpg" style="height: 400px;" alt="Bogamis' Choice Awards 3">
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-card reveal cursor-pointer" data-activity="trip">
+                <button class="card-back-btn" aria-label="Quay lại"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg></button>
+                <div class="card-img-wrapper">
+                    <img class="card-cover" src="../assets/bogatrip.jpg" alt="BOGATRIP">
+                </div>
+                <h3 data-i18n="highlights.trip.title">BOGATRIP</h3>
+                <p class="card-short-desc" data-i18n="highlights.trip.desc">BOGAMIS tổ chức chuyến đi ngoại tỉnh cho các thành viên trong CLB.</p>
+                <div class="card-expanded-content">
+                    <div class="card-date" data-i18n="highlights.trip.date">Tháng 5 - Hằng Năm</div>
+                    <div class="card-full-desc" data-i18n="highlights.trip.full">BOGAMIS tổ chức các chuyến đi ngoại tỉnh cho các thành viên trong CLB. Đây là dịp để các thành viên thư giãn, giải trí sau những giờ học tập và làm việc căng thẳng, đồng thời tăng cường sự gắn kết giữa các thành viên trong CLB. Đó cũng là dịp giao lưu sở thích với các <span><a href="https://www.facebook.com/bogamis/posts/pfbid035oTjJoPrNA3xMFi2W4Dqrv524XeKdkqzuike7BDsadBgrz8E5fgYdNSgJD3SVDsBl" target="_blank" style="color: #fff; text-decoration: none; font-weight: bold;">CLB Boardgame ở tỉnh khác.</a></span></div>
+                    <div class="card-gallery" style="grid-template-columns: repeat(2, 1fr);">
+                        <img src="../assets/bogatrip1.jpg" style="height: 400px;" alt="Bogamis' Choice Awards 1">
+                        <img src="../assets/bogatrip2.jpg" style="height: 400px;" alt="Bogamis' Choice Awards 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner reveal smooth-fade-y" style="background: linear-gradient(to bottom, #0d1222 0%, rgba(0,0,0,0.35) 10%, rgba(0,0,0,0.35) 30%, #0d1222 100%), url('../assets/Collaborations/op.jpg') center/cover;">
+        <div class="cta-content">
+            <h2 data-i18n="cta.title"> ĐỒNG HÀNH VỚI CHÚNG TÔI</h2>
+            <p data-i18n="cta.desc">Hãy cùng chúng tôi viết tiếp hành trình rực rỡ của BOGAMIS tại thành phố Đà Nẵng.</p>
+            <div class="cta-buttons">
+                <a href="https://www.facebook.com/bogamis" class="btn" data-i18n="nav.donate" target="_blank">Hỗ trợ</a>
+                <a href="https://forms.gle/BSFNZcjuc8srbFkQ7" class="btn-outline" data-i18n="cta.volunteer" target="_blank">Đăng ký thành viên</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="partners" class="partners-section reveal smooth-fade-y" style="background: linear-gradient(to bottom, #0d1222 0%, rgba(0,0,0,0.65) 15%, rgba(0,0,0,0.65) 85%, #0d1222 100%), url('../assets/op2.jpg') center/cover;">
+        <h2 data-i18n="partners.title">BOGAMIS đã hân hạnh được đồng hành cùng với</h2>
+
+        <div class="partners-marquee-wrapper">
+            <div class="partners-marquee">
+                <div class="partner-circle">
+                    <a href="https://www.facebook.com/littlepepper.foundation" target="_blank">
+                        <img src="../assets/Collaborations/LittlePepper.jpg">
+                    </a>
+                </div>
+                <div class="partner-circle">
+                    <a href="https://www.facebook.com/profile.php?id=61564071091384" target="_blank">
+                        <img src="../assets/Collaborations/Dandelions.jpg">
+                    </a>
+                </div>
+                <div class="partner-circle">
+                    <a href="https://www.facebook.com/tutstisconcept" target="_blank">
+                        <img src="../assets/Collaborations/Tutis.jpg">
+                    </a>
+                </div>
+                <div class="partner-circle">
+                    <a href="https://www.facebook.com/jolhaus" target="_blank">
+                        <img src="../assets/Collaborations/JOL.jpg">
+                    </a>
+                </div>
+                <div class="partner-circle">
+                    <a href="https://www.facebook.com/englishzoodn" target="_blank">
+                        <img src="../assets/EnglishZoo.jpg">
+                    </a>
+                </div>
+                <div class="partner-circle">
+                    <a href="https://www.facebook.com/nekomisclub" target="_blank">
+                        <img src="../assets/nekomis.jpg">
+                    </a>
+                </div>
+                <div class="partner-circle">
+                    <a href="https://www.facebook.com/profile.php?id=100057644859847" target="_blank">
+                        <img src="../assets/CFLE.jpg">
+                    </a>
+                </div>
+                <div class="partner-circle">
+                    <a href="https://www.facebook.com/BoardgameQH" target="_blank">
+                        <img src="../assets/BGQH.jpg">
+                    </a>
+                </div>
+                <div class="partner-circle">
+                    <a href="https://sosvietnam.org/villages/da-nang" target="_blank">
+                        <img src="../assets/sos.jpg">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid reveal">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">
+                    <img src="../assets/582696048_1406053244853117_580742030979732830_n.jpg" alt="Logo">
+                    <span>BOGAMIS</span>
+                </a>
+                <p class="footer-desc" data-i18n="footer.desc">BOGAMIS là câu lạc bộ với hơn 9 năm hoạt động, mang đến môi trường giao lưu, sáng tạo và phát triển kỹ năng cho các bạn trẻ.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer.links">Liên kết</h4>
+                <ul>
+                    <li><a href="about-us.html" data-i18n="nav.about">Về Chúng Tôi</a></li>
+                    <li><a href="index.html#generations" data-i18n="nav.generations">Các Thế Hệ</a></li>
+                    <li><a href="#" data-i18n="footer.blog">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer.contact">Liên hệ</h4>
+                <div class="footer-contact">
+                    <p><strong>Địa chỉ:</strong> 01 Vũ Văn Dũng, P.An Hải, TP.Đà Nẵng, Việt Nam</p>
+                    <p><strong>Email:</strong> bogamisclub@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer.social">Kết nối cùng BOGAMIS</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/bogamis">FB</a>
+                    <a href="https://www.instagram.com/bogamisclub/">IG</a>
+                    <a href="mailto:bogamisclub@gmail.com">GM</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">Copyright © 2026 BOGAMIS. All Rights Reserved.</div>
+            <div class="footer-bottom-links">
+                <a href="#" data-i18n="footer.terms">Điều khoản</a>
+                <a href="#" data-i18n="footer.privacy">Bảo mật</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../anime.min.js"></script>
+    <script src="../script.js?v=6"></script>
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGAMIS</title>
+    <link rel="stylesheet" href="../reset.css">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .about-page {
+            max-width: 1000px;
+            margin: 10rem auto 4rem;
+            padding: 2rem;
+            min-height: 60vh;
+        }
+        
+        .about-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .about-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .about-content {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: var(--glass-shadow);
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .about-content h2 {
+            font-size: 2rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="settings-modal">
+        <div class="settings-content">
+            <div class="settings-header">
+                <h3 data-i18n="settings.title">Cài Đặt Hiển Thị</h3>
+                <button id="close-settings" class="close-btn">&times;</button>
+            </div>
+            <div class="setting-group">
+                <label for="setting-theme" data-i18n="settings.theme">Giao Diện Navbar</label>
+                <select id="setting-theme">
+                    <option value="light" data-i18n="settings.theme.light">Sáng (White)</option>
+                    <option value="dark" data-i18n="settings.theme.dark">Tối (Dark Nav)</option>
+                </select>
+            </div>
+            <div class="setting-group">
+                <label for="setting-accent" data-i18n="settings.accent">Màu Chủ Đạo</label>
+                <input type="color" id="setting-accent" value="#e58d97">
+            </div>
+        </div>
+    </div>
+
+    <nav id="navbar" class="glass-panel">
+        <a href="index.html" class="logo">
+            <img src="../assets/582696048_1406053244853117_580742030979732830_n.jpg" alt="BOGAMIS Logo">
+            <span>BOGAMIS</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html" data-i18n="nav.home">Trang Chủ</a></li>
+            <li><a href="about-us.html" data-i18n="nav.about">Về Chúng Tôi</a></li>
+            <li><a href="index.html#generations" data-i18n="nav.generations">Các Thế Hệ</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="lang-switch-btn" class="lang-switch">🇻🇳 VI</button>
+            <button id="settings-btn" class="icon-btn" title="Settings">⚙️</button>
+            <a href="index.html#generations" class="btn" style="padding: 0.6rem 1.4rem;" data-i18n="nav.donate">Quyên góp</a>
+        </div>
+    </nav>
+
+    <main class="about-page">
+        <div class="about-header">
+            <h1 class="text-gradient" data-i18n="nav.about">Về Chúng Tôi</h1>
+            <p style="color: var(--text-secondary);" data-i18n="about.subtitle">Câu lạc bộ Boardgame tại trường THPT Chuyên Lê Quý Đôn - Đà Nẵng</p>
+        </div>
+
+        <section class="about-content">
+            <h2 data-i18n="about.story.title">Câu Chuyện Của BOGAMIS</h2>
+            <p data-i18n="about.story.content">
+                BOGAMIS không chỉ là một câu lạc bộ, mà là một gia đình nơi tụ hội những trái tim đam mê với những bộ môn Boardgame.
+                Tại đây, chúng tôi cùng nhau xây dựng một cộng đồng lành mạnh, vui vẻ và đầy trí tuệ.
+            </p>
+
+            <h2 data-i18n="about.mission.title">Sứ Mệnh</h2>
+            <p data-i18n="about.mission.content">
+                Kết nối các thế hệ học sinh trường THPT Chuyên Lê Quý Đôn thông qua những giờ phút giải trí tư duy với Board Game.
+                Giới thiệu và lan tỏa văn hoá Board Game đến đông đảo các bạn trẻ.
+            </p>
+
+            <h2 data-i18n="about.activities.title">Hoạt Động Nổi Bật</h2>
+            <p data-i18n="about.activities.content">
+                Xuyên suốt quá trình hoạt động, BOGAMIS liên tục tổ chức các sự kiện hấp dẫn: từ những buổi sinh hoạt câu lạc bộ thường kỳ,
+                đến các giải đấu Ma Sói, Running Man, và các sự kiện gẫy quỹ quy tụ đông đảo các bạn học sinh tham gia.
+            </p>
+
+            <h2 data-i18n="about.contact.title">Liên Hệ Với BOGAMIS</h2>
+            <ul style="list-style-type: none; padding: 0; color: var(--text-secondary); line-height: 2;">
+                <li>📍 <strong data-i18n="about.contact.address.label">Địa chỉ:</strong> <span data-i18n="about.contact.address.value">01 Vũ Văn Dũng, P. An Hải Tây, Quận Sơn Trà, TP. Đà Nẵng (THPT Chuyên Lê Quý Đôn)</span></li>
+                <li>📧 <strong>Email:</strong> <a href="mailto:bogamisclub@gmail.com" style="color: var(--accent-color); text-decoration: none;">bogamisclub@gmail.com</a></li>
+                <li>📘 <strong>Fanpage:</strong> <a href="https://www.facebook.com/bogamis" target="_blank" style="color: var(--accent-color); text-decoration: none;">BOGAMIS Board Game Club - THPT Chuyên Lê Quý Đôn</a></li>
+                <li>📸 <strong>Instagram:</strong> <a href="https://www.instagram.com/bogamisclub/" target="_blank" style="color: var(--accent-color); text-decoration: none;">@bogamisclub</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="../anime.min.js"></script>
+    <script src="../script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Settings handlers
+            const btnSettings = document.getElementById('settings-btn');
+            const modalSettings = document.getElementById('settings-modal');
+            const btnClose = document.getElementById('close-settings');
+            const langBtn = document.getElementById('lang-switch-btn');
+
+            if (langBtn && typeof toggleLanguage === 'function') langBtn.addEventListener('click', toggleLanguage);
+
+            if (btnSettings && modalSettings) {
+                btnSettings.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    modalSettings.style.display = 'flex';
+                    if (typeof anime !== 'undefined' && anime.animate) {
+                        anime.animate(modalSettings, { opacity: [0, 1], duration: 250, ease: 'outQuad' });
+                        anime.animate(modalSettings.querySelector('.settings-content'), { translateY: [30, 0], scale: [0.85, 1], opacity: [0, 1], duration: 400, ease: 'outElastic(1, .8)' });
+                    }
+                });
+            }
+
+            if (btnClose && modalSettings) {
+                btnClose.addEventListener('click', () => {
+                    if (typeof anime !== 'undefined' && anime.animate) {
+                        anime.animate(modalSettings.querySelector('.settings-content'), { translateY: [0, 20], scale: [1, 0.85], opacity: [1, 0], duration: 250, ease: 'inQuad' });
+                        anime.animate(modalSettings, { opacity: [1, 0], duration: 300, ease: 'inQuad', onComplete: () => { modalSettings.style.display = 'none'; } });
+                    } else { modalSettings.style.display = 'none'; }
+                });
+            }
+
+            const themeSelect = document.getElementById('setting-theme');
+            if (themeSelect && typeof applyTheme === 'function') {
+                themeSelect.value = localStorage.getItem('siteTheme') || 'light';
+                themeSelect.addEventListener('change', (e) => { localStorage.setItem('siteTheme', e.target.value); applyTheme(e.target.value); });
+            }
+            const accentInput = document.getElementById('setting-accent');
+            if (accentInput && typeof applyAccent === 'function') {
+                accentInput.value = localStorage.getItem('siteAccent') || '#e58d97';
+                accentInput.addEventListener('input', (e) => { localStorage.setItem('siteAccent', e.target.value); applyAccent(e.target.value); });
+            }
+        });
+    </script>
+</body>
+
+</html>
+

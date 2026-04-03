@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGAMIS WEB - GEN 3</title>
+    <link rel="stylesheet" href="../reset.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../gen-template.css">
+</head>
+
+<body>
+
+    <div id="gen-root"></div>
+
+    <script src="../anime.min.js"></script>
+    <script src="../script.js"></script>
+    <script src="../gen-widget.js"></script>
+    <script>
+        const genData = {
+            generationName: "GEN 3",
+            term: "Nhiệm kỳ 2019 - 2020",           
+            logoUrl: "../assets/582696048_1406053244853117_580742030979732830_n.jpg",
+            backgroundUrl: "../assets/Gen_3/gen3back.jpg",        
+
+            theme: {
+                primaryColor: "#12103a",              
+                secondaryColor: "#ff4081",           
+                accentColor: "#ffd600",              
+                accentColor2: "#ff9100",              
+                timelineWidth: "2000px",
+                backgroundOverlayOpacity: 0.6,
+                textGlowIntensity: 10,
+                hoverBorderColor: "#ffd600"           
+            },
+
+            about: {
+                title: "Vươn Lên Mạnh Mẽ",         
+                content: "Thế hệ 3 của BOGAMIS tiếp tục kế thừa và phát triển những giá trị cốt lõi từ các thế hệ trước. Với tinh thần sáng tạo và khát vọng vươn lên, GEN 3 đã tổ chức nhiều hoạt động ý nghĩa, gắn kết các thành viên và mở rộng tầm ảnh hưởng của câu lạc bộ."
+            },
+
+            timeline: [
+                {
+                    title: "09/11/2019",
+                    description: "✨Bo bí bo bo bo!!! Bogamis đã gửi mail cho bạn rồi nè! Hẹn gặp các ứng viên trong buổi casting trực tiếp vào chiều thứ 7 ngày 9/11/2019.",
+                    imageUrls: [
+                        "../assets/Gen_3/castingcall.jpg"             
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url: "https://www.facebook.com/photo?fbid=833695687064939&set=pb.100063453651063.-2207520000"
+                },
+                {
+                    title: "14/11/2019",
+                    description: "CHÀO MỪNG BAN CHỦ NHIỆM 2020",
+                    imageUrls: [
+                        "../assets/Gen_3/presi.jpg",      
+                        "../assets/Gen_3/phopresi.jpg", 
+                        "../assets/Gen_3/mc.jpg",    // ← Thêm tên file ảnh
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 32%; height: 200px; object-fit: cover;"
+                    },
+                    url: "https://www.facebook.com/bogamis/posts/pfbid027ET9qAuDNRAFtqPvqk8YjGcZsKcgdoUaZTJn4cenxKTr8DzMwqn5YG86kEE72Y6Ql"
+                },
+                {
+                    title: "22/11/2019",
+                    description: "𝐁𝐎𝐆𝐀𝐂𝐎𝐗\n\n Cóc ca cóc cách \nLại đây Bo mách \nDự án thơ ca \nLà Bo-ga-cox!\n\n 🐸 𝐁𝐎𝐆𝐀𝐂𝐎𝐗 là dự án Thơ Con Cóc thuộc CLB Bogamis, diễn đàn quy tụ những bạn học sinh có tâm hồn thơ ca. Với phong trào đầu tiên là Thơ Con Cóc, hãy cùng tham gia để làm nên tập Thơ Con Cóc đầu tiên nào!",
+                    imageUrls: [
+                        "../assets/Gen_3/bogacox.jpg",  
+                        "../assets/Gen_3/bogacox2.jpg",    
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 48%; height: 200px; object-fit: cover;"
+                    },
+                    url: "https://www.facebook.com/photo/?fbid=848352738932567&set=pb.100063453651063.-2207520000"
+                }
+                ,
+                {
+                    title: "07/01/2020",
+                    description: "Loa loa loa loa\n\nMùa xuân 2020 đang gõ cửa đến từng nhà, còn các bạn yêu của Bogamis ơi, các bạn đang làm gì vậy?Chúng tớ là biệt đội Bogamis.\n\nVà các bạn của tớ ơiiii, các bạn đã sẵn sàng cho cuộc đổ bộ của #SpringEvent chưaaaaa?????\n\nKhông để các bạn chờ lâu hơn nữa, cuộc đổ bộ chính thức mang tên ĐẠP THANH FESTIVAL - LUNAR SEASON 3.",
+                    imageUrls: [
+                        "../assets/Gen_3/dapthanhfesti.jpg" 
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 100%; height: 500px; object-fit: cover;"
+                    },
+                    url: "https://www.facebook.com/photo/?fbid=890075731426934&set=pb.100063453651063.-2207520000"
+                }
+            ]
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const widget = new GenerationWidget(genData);
+            widget.mount('gen-root');
+        });
+    </script>
+</body>
+
+</html>

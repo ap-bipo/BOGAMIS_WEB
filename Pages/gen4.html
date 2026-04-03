@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGAMIS WEB - GEN 4</title>
+    <link rel="stylesheet" href="../reset.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../gen-template.css">
+</head>
+
+<body>
+
+    <div id="gen-root"></div>
+
+    <script src="../anime.min.js"></script>
+    <script src="../script.js"></script>
+    <script src="../gen-widget.js"></script>
+    <script>
+        const genData = {
+            generationName: "GEN 4",
+            term: "Nhiệm kỳ 2020 - 2021",         
+            logoUrl: "../assets/582696048_1406053244853117_580742030979732830_n.jpg",
+            backgroundUrl: "../assets/Gen_4/back.jpg",       
+
+            theme: {
+                primaryColor: "#050a05",              
+                secondaryColor: "#1b5e20",            
+                accentColor: "#69f0ae",               
+                accentColor2: "#e8f5e9",              
+                timelineWidth: "2000px",
+                backgroundOverlayOpacity: 0.55,
+                textGlowIntensity: 10,
+                hoverBorderColor: "#69f0ae"           
+            },
+
+            about: {
+                title: "Tiến Bước Vững Vàng",        
+                content: "Thế hệ 4 của BOGAMIS vươn lên trong giai đoạn đầy thử thách, tiếp nối ngọn lửa từ các thế hệ trước với bản lĩnh và sự sáng tạo. GEN 4 đã để lại những dấu ấn riêng trong hành trình phát triển bền vững của câu lạc bộ."
+            },
+
+            timeline: [
+                {
+                    title: "10/08/2020",
+                    description: "✨Chia sẻ từ ba bé Bo \n\nChuyện tình mình và Boardgame:\n\n Giới thiệu đôi nét về ba bé Bo: Một nhà Mafia tài phiệt kiêm tổng tài tập đoàn lớn nhất nhì Việt Nam, khuôn mặt điển trai góc cạnh cao 2m1 với 72 múi bụng, mỗi ngày thức dậy trên chiếc giường rộng 105 mét vuông. Boardgame đã giúp ba bé Bo làm được những điều đó.",
+                    imageUrls: [
+                        "../assets/Gen_4/modau.jpg"          
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url: "https://www.facebook.com/photo/?fbid=1051329838634855&set=pb.100063453651063.-2207520000"
+                },
+                {
+                    title: "26/08/2020",
+                    description: "//Giải đấu MA SÓI ONLINE// \n\nThe Deadly Invite - Lời thỉnh cầu từ quá khứ\nBogawolf - một ngôi làng từng yên bình, nay đang trên bờ vực giữa ranh giới sống và chết. Chúng đã thức giấc, bọn sói đã trở lại.",
+                    imageUrls: [
+                        "../assets/Gen_4/bogwold.jpg" , 
+                        "../assets/Gen_4/bogawolf2.jpg"          
+                    ],
+                    imageOptions: {
+                        contentWidth: "150%",
+                        containerStyle: "display: flex; justify-content: space-between; gap: 10px;",
+                        imageStyle: "width: 100%; height: 200px; object-fit: cover;"
+                    },
+                    url: "https://www.facebook.com/photo.php?fbid=1064297340671438&set=pb.100063453651063.-2207520000&type=3"
+                }
+            ]
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const widget = new GenerationWidget(genData);
+            widget.mount('gen-root');
+        });
+    </script>
+</body>
+
+</html>
