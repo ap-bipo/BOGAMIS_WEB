@@ -2,6 +2,8 @@
 
 BOGAMIS WEB is the official website for the **BOGAMIS Board Game Club**, a vibrant community in Da Nang, Vietnam with over 9 years of active operations, 360+ past and present members, 10+ major projects, and 30+ events.
 
+_[Click here for further information](https://bogamis.netlify.app/)_
+
 ## Purpose
 
 The main purpose of the BOGAMIS website is to serve as a digital portfolio and hub for the club. It showcases the club's rich history, its diverse generations of members, highlights prominent activities, and provides ways for people to connect, register as members, or donate to support the community. The website aims to capture the enthusiastic and connected spirit of board game lovers.
